@@ -1,4 +1,5 @@
-# Jal Drishti (जल दृष्टि) — Urban Flood Nowcasting & Safe Route System
+#Smart India Hackathon (SIH) 2026
+### Jal Drishti (जल दृष्टि) — Urban Flood Nowcasting & Safe Route System
 
 > **A realistic, demonstrable, and explainable decision-support prototype for municipal authorities, disaster response teams, and citizens.**
 
